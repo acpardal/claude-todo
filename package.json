@@ -1,0 +1,12 @@
+{
+  "name": "simple-todo-cli",
+  "version": "1.0.0",
+  "description": "A simple command-line todo list application",
+  "main": "todo.js",
+  "scripts": {
+    "start": "node todo.js"
+  },
+  "keywords": ["todo", "cli", "task-manager"],
+  "author": "",
+  "license": "MIT"
+}
